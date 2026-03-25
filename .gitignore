@@ -1,0 +1,17 @@
+*.iml
+.gradle/
+local.properties
+.idea/
+*/build/
+*.apk
+*.aab
+*.keystore
+google-services.json
+target/
+*.jar
+*.war
+.env
+application-prod.properties
+firebase-service-account.json
+.DS_Store
+*.log
